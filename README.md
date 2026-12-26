@@ -1,10 +1,11 @@
 # ONLINK: Operational Network Linkage Interface Navigator Kit
-### I am the original creator, superprogrammer22-modules.
 
 [![PyPI Version](https://img.shields.io/pypi/v/search.svg)](https://pypi.org/project/onlink/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **onlink** is a powerful Python utility module designed to simplify common networking, search, and web-scraping tasks. Following the "simplify one thing" philosophy, search abstracts away the complexity of managing HTTP requests, parsing responses, handling errors, and integrating search APIs, making external data retrieval clean and Pythonic.
+
+Note: this is repository is forked, but I am the owner of the original creator's account, superprogrammer22-modules.
 
 ---
 
